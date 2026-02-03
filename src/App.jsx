@@ -138,7 +138,7 @@ const PlannerSOP = () => {
                 確認 Spec Center<br/>已於上下架勾選
               </div>
               <div className="mt-2">
-                <ExternalLinkButton href="http://spec.plustek.com">
+                <ExternalLinkButton href="http://plustek.com.tw/spec-center/global/program/spec-center.php">
                   Spec Center
                 </ExternalLinkButton>
               </div>
@@ -825,7 +825,7 @@ const PlannerSOP = () => {
               <CheckItem id="6-1">
                 <div className="flex items-center gap-2 flex-wrap">
                   <span>至</span>
-                  <ExternalLinkButton href="http://spec.plustek.com">
+                  <ExternalLinkButton href="http://plustek.com.tw/spec-center/global/program/spec-center.php">
                     Spec Center
                   </ExternalLinkButton>
                   <span>勾選需上架地區</span>
@@ -869,7 +869,7 @@ const PlannerSOP = () => {
               <CheckItem id="6-2">
                 <div className="flex items-center gap-2 flex-wrap">
                   <span>再次於</span>
-                  <ExternalLinkButton href="http://spec.plustek.com">
+                  <ExternalLinkButton href="http://plustek.com.tw/spec-center/global/program/spec-center.php">
                     Spec Center
                   </ExternalLinkButton>
                   <span><strong>確認 Filter 內容</strong></span>
@@ -880,7 +880,7 @@ const PlannerSOP = () => {
                 <div className="flex items-center gap-2 flex-wrap">
                   <Award className="w-4 h-4 text-purple-500" />
                   <span>於</span>
-                  <ExternalLinkButton href="http://spec.plustek.com/feature-icon">
+                  <ExternalLinkButton href="https://www.plusteksystem.com/offical/icons.php">
                     Feature Icon
                   </ExternalLinkButton>
                   <span>勾選適合項目</span>
@@ -925,7 +925,7 @@ const PlannerSOP = () => {
               <CheckItem id="6m-1">
                 <div className="flex items-center gap-2 flex-wrap">
                   <span>至</span>
-                  <ExternalLinkButton href="http://spec.plustek.com">
+                  <ExternalLinkButton href="http://plustek.com.tw/spec-center/global/program/spec-center.php">
                     Spec Center
                   </ExternalLinkButton>
                   <span>確認/更新上架地區設定</span>
@@ -935,7 +935,7 @@ const PlannerSOP = () => {
               <CheckItem id="6m-2">
                 <div className="flex items-center gap-2 flex-wrap">
                   <span>確認</span>
-                  <ExternalLinkButton href="http://spec.plustek.com">
+                  <ExternalLinkButton href="http://plustek.com.tw/spec-center/global/program/spec-center.php">
                     Spec Center
                   </ExternalLinkButton>
                   <span>Filter 內容（如有更新）</span>
@@ -945,7 +945,7 @@ const PlannerSOP = () => {
               <CheckItem id="6m-3">
                 <div className="flex items-center gap-2 flex-wrap">
                   <span>確認</span>
-                  <ExternalLinkButton href="http://spec.plustek.com/feature-icon">
+                  <ExternalLinkButton href="https://www.plusteksystem.com/offical/icons.php">
                     Feature Icon
                   </ExternalLinkButton>
                   <span>設定（如有更新）</span>
